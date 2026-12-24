@@ -161,7 +161,7 @@ Open http://localhost:5173
 ![Dashboard](screenshots/dashboard.png)
 
 ### Mobile view
-![Mobile view](screenshots/mobile.png)
+![Mobile view](screenshots/mobileview.png)
 
 ### Database
 ![Database](screenshots/database.png)
