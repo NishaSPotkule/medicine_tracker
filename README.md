@@ -158,13 +158,13 @@ Open http://localhost:5173
 
 ## Screenshots
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### Mobile view
-![Mobile view](screenshots/mobileview.png)
+![Mobile view](mobileview.png)
 
 ### Database
-![Database](screenshots/database.png)
+![Database](database.png)
 
 ## Challenges and how they were solved
 | Problem | Cause and fix |
